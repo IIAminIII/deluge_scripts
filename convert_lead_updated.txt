@@ -1,0 +1,32 @@
+submitted_by : Aminul Islam 
+date : 5 oct , 2025
+updated : 10th oct, 2025
+
+
+task : Task 2: On Custom Button Press Convert Lead to Account, Contact and Deal. Notes , Activities and Attachments will move to Deal.
+
+*You are not allowed to use convert function
+
+
+button_name : Convert_Lead
+
+
+video_links : https://workdrive.zohoexternal.com/file/um3323a69a2a2ebe84fd39aa5b85825fbba4d
+updated_video : https://workdrive.zohoexternal.com/file/kdnkhb115aacda7ae4bf2aae391d01b5fc258
+updated_video : https://workdrive.zohoexternal.com/file/pmcqz890b9a225f4d401b9944c142e71aabea
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051549033
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051608019
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051584030
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051607018
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543796
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051570047
+
+new_tested_record : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051967036
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051939024
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051933026
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051977026
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052106001
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052060005
+                    https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052092004

@@ -1,0 +1,10 @@
+Submitted BY 
+Aminul Islam 
+12 th nov, 2025
+
+
+task Name: Connect deals with existing Workdrive folders
+           Need to create folders according to deals .If it is linked with account or contact then folders will be created according to the account and contact names but if the folders already exist with those names then, deal folder will be created in those folder.
+
+==> created workflow and task is completed 
+url : https://connect.zoho.com/portal/instawebworks/task/125695000003296153

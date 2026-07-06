@@ -1,0 +1,28 @@
+void schedule.sending_mail_to_admin()
+{
+cv_id = {"cvid":"6230848000052475315"};
+deals = zoho.crm.getRecords("Deals",1,200,cv_id);
+current_day = now.toString("yyyy-MM-dd","Asia/Dhaka").toDate().getDayOfWeek();
+content_list = List();
+for each  deal in deals
+{
+	deal_link = "https://crm.zoho.com/crm/org850288137/tab/Potentials/" + deal.get("id");
+	if(current_day == ifNull(deal.get("Start_Date"),0).getDayOfWeek())
+	{
+		content = "<html><h2>Meeting Info</h2><h5>Zoho Mail : </h5><h5>Calender URL : </h5><table><tbody><tr><th>Client Email</th><th>Start Date</th><th>Closing Date</th><th>Deal URL</th></tr><tr><td>" + deal.get("Email") + "</td><td>" + deal.get("Start_Date") + "</td><td>" + deal.get("Closing_Date") + "</td><td>" + deal_link + "</td></tr></tbody></table></div></body></html>";
+		content_list.add(content);
+	}
+}
+if(content_list.size() == 0){
+	content = "<html><h2>There is No Meeting With Client Today</h2></html>";
+	content_list.add(content);
+} 
+
+	sendmail
+	[
+		from :zoho.adminuserid
+		to :"aminalislam4223@gmail.com"
+		subject :"to book an appointment with Joe and Client."
+		message :content_list
+	]
+}

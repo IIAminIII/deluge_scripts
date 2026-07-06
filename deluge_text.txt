@@ -1,0 +1,15 @@
+Submitted by 
+Aminul Islam 
+19 sept , 2025
+
+
+Task : Contest Task
+
+       Task description and input data are provided.
+
+       Sample Input and Output please find from Zip
+
+fuction : deluge_contest
+
+
+video_link : https://workdrive.zohoexternal.com/file/jg4k601653d7f97334399ac41499550ce2c48

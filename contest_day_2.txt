@@ -1,0 +1,8 @@
+submitted by
+Aminul Islam
+28th october
+
+
+function names : 1. getting_root_domain_from_email
+                 2. converting_lead(created_button)
+                 3. creating_an_invoice(will work with the blueprint after the stage transition)

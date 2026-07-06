@@ -1,0 +1,33 @@
+submited_by:
+Aminul Islam 
+4 oct, 2025
+updated : 15th oct
+
+task : On Creatiion/Edit/Delete of a Deal, Update Total Deal Amount of that Linked Account to the Account Module (only if accout type is 'Active'.)
+
+Create Necessary field if required
+
+
+
+workflow_names : 1. on_creation_of_a_deal_account_amount_update
+                 2. on_updating_deal_amount_update_total_amount
+                 3. on_editing_a_deal_updating_total_amount
+                 4. on_deleting_a_deal_update_total_amount
+                 5. updating_total_amount_after_changing_type
+
+
+video_link: https://workdrive.zohoexternal.com/file/1zpgpe7e1d6d8ef92498a885df98c5687514f
+updated_video_link : https://workdrive.zohoexternal.com/file/pmcqza0c9ba47b5a749ff935a1d84f01733c4
+updated_video : https://workdrive.zohoexternal.com/file/l6jw0841f6f048a1c40e99a5ecbabdc7f3ce4
+
+tested_recordas : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543334
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543376  
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543529
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543571
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543625
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051556025
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051543796
+                  https://crm.zoho.com/crm/org850288137/tab/Accounts/6230848000049746278
+                  https://crm.zoho.com/crm/org850288137/tab/Accounts/6230848000051836008
+                  https://crm.zoho.com/crm/org850288137/tab/Accounts/6230848000051633126
+                  https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052238752

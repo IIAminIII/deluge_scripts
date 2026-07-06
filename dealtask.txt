@@ -1,0 +1,30 @@
+Submitted By : Aminul Islam 
+date : 4 September , 2025
+
+Task :  Rename Deal Name, on this Format Deal-0001
+        Deal Name Format : Deal-0001
+        
+        1. Reset Deal Name for Each year like this Deal-2022-0000
+        2. Reset and Count Deal Name based on Linked Account Deal-Account_Name-0000
+        3. Reset Deal Name for Each Month like this Deal-2022-01-0000
+
+tested links : Deals(module) : 1. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203747
+                               2. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203680
+                               3. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203516
+                               4. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203476
+                               5. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203422
+                               6. https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050203283
+
+
+
+video link : part 1 : https://workdrive.zoho.com/file/piq1q06e78ccff06b4b9faef6e28fe0cbf464
+             
+
+workflow name : resetting_deal_name_based_on_year
+                update_deal_name_based_on_year
+workflow name :
+                resetting_deal_name_according_to_month_year
+                update_deal_name_based_on_year_month
+workflow name :
+                resetting_deal_name_based_on_acc_name
+                update_deal_name_based_on_account

@@ -1,0 +1,27 @@
+Submitted BY :
+Aminul Islam 
+sept 13, 2025
+
+
+task : Exploring Rest API
+
+
+fucntion Name : 1. get_related_records_rest_api
+                2. get_related_records_count_of_a_record
+                3. update_related_records
+                4. delink_related_records
+                5. related_records_of_a_deleted_record
+                6. send_mail_merge
+                7. download_mail_merge
+                8. merge_records
+
+
+
+tested Records : https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000049822431
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050672088
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050663064
+                 https://crm.zoho.com/crm/org850288137/tab/Campaigns/6230848000050801316
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000050801466
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796139
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050801258
+                 https://crm.zoho.com/crm/org850288137/tab/Campaigns/6230848000050801494

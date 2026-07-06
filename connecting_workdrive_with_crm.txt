@@ -1,0 +1,23 @@
+Submitted BY 
+Aminul Islam 
+12 th nov, 2025
+
+
+task Name: Connect deals with existing Workdrive folders
+           Need to create folders according to deals .If it is linked with account or contact then folders will be created according to the account and contact names but if the folders already exist with those names then, deal folder will be created in those folder.
+
+
+
+workflow_name : connecting_deals_with_existing_wordrive_folder
+
+
+
+video_links : https://workdrive.zohoexternal.com/file/uowry1e1c0d53f8de4b36ab1849577b33b0e8
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495728
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495681
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495637
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495568
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495469
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053495239

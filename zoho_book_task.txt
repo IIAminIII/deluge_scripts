@@ -1,0 +1,17 @@
+submitted By 
+Aminul Islam
+
+
+
+task : 1. If new account is created in CRM, new customer will be added in BOOK with the similar details.
+       2. If new contact is created in CRM, new contact person will be added in BOOK associating with the relevant customer.
+
+
+workflow_names : 1. create_book_customer_according_to_accounts 
+                 2. creating_contact_in_zoho_book
+
+
+tested_record : 1. https://books.zoho.com/app/861054558#/contacts/5556681000002244001?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=A
+                2. https://books.zoho.com/app/861054558#/contacts/5556681000002245001?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=A
+                3. https://books.zoho.com/app/861054558#/contacts/5556681000002246001?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=A
+                4. https://books.zoho.com/app/861054558#/contacts/5556681000002247001?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=A

@@ -1,0 +1,12 @@
+submitted by
+Aminul Islam 
+20 sept , 2025
+
+
+task : getting records through COQL query
+
+
+function : 1. records_through_coql_query
+           2. crm_join_coql_query
+           3. subquery_coql
+

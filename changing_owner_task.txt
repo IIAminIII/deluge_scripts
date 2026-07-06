@@ -1,0 +1,36 @@
+Submitted By 
+Aminul Islam 
+8th September, 2025
+updated : 13th oct, 2025
+
+task :  Create Button on Details View/List View/ Utility menu and Do the Same Task of Changing Record owner to the person clicked the Button.
+        Create Button On
+        List View
+        Details View
+        Utility Menu
+        Task: make Record Owner Who click the button.
+
+
+function name : 1. Details_View : making_record_owner_details_view
+                2. Utility_View : making_record_owner_utility_view
+                3. List_View : change_owner
+
+updated_video : https://workdrive.zohoexternal.com/file/pmcqzc8bc97fd2c4541eb90d038428a565461
+
+
+
+video link : updated video : https://workdrive.zohoexternal.com/file/2medg1ea8ccaf063d473e92d6a241727d582b
+
+             https://workdrive.zohoexternal.com/file/1aent6efc3eb163e44b278e8661b9c2253dbd
+             
+             second part : https://workdrive.zohoexternal.com/file/qdv0da59aa8198b64412b9ec6a111c2e9db85
+             
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050495221
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050495199
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000049822431
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000043463210
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000043463184
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050495221
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000050495177
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000043345084

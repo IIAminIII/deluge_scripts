@@ -1,0 +1,29 @@
+submitted by 
+Aminul Islam 
+24th oct, 2025
+
+
+Task : In CRM, if One Custom Field Value is Yes, give a Discount Before Calculating Tax and send invoice.
+
+
+Blueprint : Sending Invoice 
+
+
+function_name : 1. send_an_invoice
+                2. creating_payment_for_invoice
+                3. cancelling_deal
+
+
+video_links : part_one : https://workdrive.zohoexternal.com/file/sb1dec172c3855ddc4c2fbcba2cc16b46e4a7
+              part_two : https://workdrive.zohoexternal.com/file/sb1dec71d2d9f3c174d669ece85aedd23c3f5
+
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052677714
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052677621
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052677447
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052677536
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052677104
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052660198
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052649762
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000052660113

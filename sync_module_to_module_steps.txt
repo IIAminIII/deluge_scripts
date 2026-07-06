@@ -1,0 +1,7 @@
+=> First, one needs to select one unique ID field for, "if else" block.
+
+=> Second, After selecting the ID now writes a "if" block. If "ID" doesn't exist that means need to create that record after creating that record needs to update into that module vice-versa.
+
+=> Third, If ID already exist then no need to create that record. Rather needs to update that record.
+
+=> This is the overall scenario for the syncing module to module or one product to another product. 

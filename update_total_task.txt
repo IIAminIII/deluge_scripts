@@ -1,0 +1,29 @@
+submitted by 
+Aminul Islam 
+25 sept, 2025
+
+
+task : On Creatiion/Edit/Delete of a Deal, Update Total Deal Amount of that Linked Account to the Account Module.
+
+workflow_names : 1. update_total_amount_on_creation
+                 2. update_total_amount_based_on_updating_deal(account_name)
+                 3. update_total_amount_based_on_deal_amount 
+                 4. update_account_total_after_deleting_a_deal 
+
+
+
+
+video_links : https://workdrive.zohoexternal.com/file/q5gbs48f90cc14e7e46bfb6ece6452da8d1ea
+
+
+
+
+
+tested_records = https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051109243
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051109141
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051109067
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051079988
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051079946
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050678145
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000050678065(deleted)
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000051079134(deleted)

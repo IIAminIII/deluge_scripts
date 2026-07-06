@@ -1,0 +1,23 @@
+Submitted By : 
+Aminul Islam 
+10th nov , 2025
+
+
+task : Create Folder In Zoho Workdrive
+If Deal is created then need to create a folder based on that deal .If it has associated accounts and contacts then folders should be created for those as well.
+
+
+wokflow_name : workdrive_folder_creation
+
+
+
+video_links : https://workdrive.zohoexternal.com/file/vpzkv9fd77bf99b5541d5bd08e5e575120cbb
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364955
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364901
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364857
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364795
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364740
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053364693
+    

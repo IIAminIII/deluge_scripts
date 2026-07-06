@@ -1,0 +1,42 @@
+submitted by 
+Aminul Islam 
+22th oct , 2025
+
+
+
+task : Map crm into zoho books 
+       
+       1. CRM Account -> Books Customer
+       2. CRM Product -> Books Item
+       3. CRM Quote -> Books Quote
+       4. CRM Invoice -> Books Invoice
+       5. CRM Contacts -> Book Contact person (i just added the contacts didn't create them seperately as there is no module called contact person now. But if needed i can create a custom module)
+
+
+
+Blueprint Name : Connecting Zoho Book 
+Pipeline : zoho book 
+
+
+
+fucntions and workflow : 1. sending_quote (for creating quote and marking it as sent in both crm and book)
+                         2. sending_invoice (for creating and marking invoice sent in both crm and book)
+                         3. creating_payment_for_invoice(for making the invoice paid in both crm and book also creating a payment)
+
+standlone_functions : 1. create_a_book_customer_according_to_account(for creating customer in book, for the contacts iam just adding the info to the customer while creating it)
+                      2. create_item_on_book_upon_creating_product(for creating item in book)
+                      3. creating_invoice_in_crm
+
+
+
+video_links = https://workdrive.zohoexternal.com/file/7t5qc4dd7c865230447e49e3e6ed202fd6650
+
+
+tested_records : https://books.zoho.com/app/861054558#/invoices/5556681000002184307?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002240061?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002329452?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002333111?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002351003?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002365017?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002361015?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D
+                 https://books.zoho.com/app/861054558#/invoices/5556681000002356049?filter_by=Status.All&per_page=25&sort_column=created_time&sort_order=D

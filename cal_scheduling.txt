@@ -1,0 +1,33 @@
+Submitted By
+Aminul Islam,
+19th Nov, 2025
+
+
+
+
+Task Name : Integrate cal.com with Zoho CRM
+
+            When a meeting is created in cal.com based upon meeting data
+
+            search client in Contacts. if not found search in Leads(convert lead if found).
+
+            1. Create Contact(if not available)
+            2. Create Deal(Link Contact and Account if avaialable)
+
+            Create Appointment in CRM as well
+
+
+function_name : cal_scheduling
+
+
+
+video_link : https://workdrive.zohoexternal.com/file/c72394474c4d4aef0448896bb8cd0eac3f0c4
+
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053849006
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053863001
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053862001
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053847001
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053841001
+                 https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000053838001

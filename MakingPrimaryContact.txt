@@ -1,0 +1,69 @@
+Submitted By : Aminul Islam 
+29 Aug , 2025
+
+
+
+Task : Create Workflow Task
+        On Contact Create a Check Box Field named "Primary Contact".
+        Mark all Contacts except this one linked to Accounts as Not Selected in the Primary Contact Field.
+        If Accounts has only One Contact, mark it Primary Contact.
+
+
+Code :  void automation.making_primary_contact_optimized(Int contact_id)
+        {
+        contact_info = zoho.crm.getRecordById("Contacts",contact_id);
+        account_name = contact_info.get("Account_Name");
+        is_primary_contact = contact_info.get("Primary_Contact");
+        related_contacts = zoho.crm.getRelatedRecords("Contacts","Accounts",account_name.get("id"));
+            if(related_contacts.size() == 1)
+            {
+                contact_map = {"Primary_Contact":true};
+                zoho.crm.updateRecord("Contacts",contact_id,contact_map);
+            }
+            else
+            {
+                update_contact = List();
+                for each  contact in related_contacts
+                {
+                    id = contact.get("id");
+                    primary_check = contact.get("Primary_Contact");
+                    if(id != contact_id && is_primary_contact == true)
+                    {
+                        contact_map = {"id":id,"Primary_Contact":false};
+                    }
+                    else
+                    {
+                        contact_map = {"id":id,"Primary_Contact":primary_check};
+                    }
+                    update_contact.add(contact_map);
+                    if(update_contact.size() == 100)
+                    {
+                        zoho.crm.bulkUpdate("Contacts",update_contact);
+                        update_contact = List();
+                    }
+                }
+                if(update_contact.size() > 0)
+                {
+                    zoho.crm.bulkUpdate("Contacts",update_contact);
+                    update_contact = List();
+                }
+            }
+        }
+
+
+test records : Accounts (module) : 1. https://crm.zoho.com/crm/org850288137/tab/Accounts/6230848000049796053
+                                   2. https://crm.zoho.com/crm/org850288137/tab/Accounts/6230848000049747001
+                
+               Contacts (module) : 1. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796071
+                                   2. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796086
+                                   3. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796113
+                                   4. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796139
+                                   5. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796280
+                                   6. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796294
+                                   7. https://crm.zoho.com/crm/org850288137/tab/Contacts/6230848000049796320   
+
+
+video links : https://docs.google.com/videos/d/1wdPxfqvjho7z8yMLbEcV1Cd7Fr4p_ceg6N_Fl5Z9Y6s/edit?usp=sharing
+
+workflow names : 1. making primary contact optimized 	
+                 2. update primary contact 

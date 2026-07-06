@@ -1,0 +1,22 @@
+submitted by : Aminul Islam
+sept 10 , 2025
+
+
+task : Create conn by your name and do all the rest api task with this conn
+       CRUD operation for Child Module
+
+
+
+
+connection_name : crm_module
+
+function_name : 1. get_records_using_rest_api
+                2. create_record_using_rest_api
+                3. update_a_record_through_rest_api
+                4. delete_record_using_rest_api
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000042867001
+                 https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050645117
+                 https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050640098
+                 https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050645124

@@ -1,0 +1,24 @@
+Submitted By
+Aminul Islam 
+Date: 2nd dec,2025
+
+
+Task Link : https://connect.zoho.com/portal/instawebworks/task/125695000003370171 
+
+
+Workflow Name : creating_folder_in_easy_workdrive (demo 4)
+Button Name : Create Folder (demo 4)
+
+
+fuction Name : function_easy_workdrive_for_crm (workflow) (demo 4)
+               easy workdrive folder creation (button) (demo 4)
+
+
+video_link : https://workdrive.zohoexternal.com/file/lzd2m6d5452e367af4c7ba9188cdf257399f4
+
+Tested Record List : https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030540267
+                     https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030540234
+                     https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030540177
+                     https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030540143
+                     https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030540060
+                     https://crm.zoho.com/crm/org735208498/tab/Potentials/4728790000030485062

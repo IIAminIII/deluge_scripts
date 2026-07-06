@@ -1,0 +1,82 @@
+Submitted BY : Aminul Islam 
+Date : 27th Aug , 2025
+
+Task  : What is the Issue of this Code and How it can be improved
+    // response = zoho.crm.getRecords("Sales_Orders",1,5000);
+    // count = 0;
+    // for each SO in response{
+    SO = zoho.crm.getRecordById("Invoices",id);
+    // info SO;
+    territory = SO.get("Territory");
+    info territory;
+    queryMap = Map();
+    queryMap.put("Name",territory);
+    criteria = "(Name:equals:" + territory + ")";
+    info criteria;
+    terrResponse = zoho.crm.searchRecords("Region_and_States",criteria);
+    info terrResponse;
+    finalTerr = terrResponse.get(0).get("id");
+    owner = terrResponse.get(0).get("Owner");
+    info owner;
+    info finalTerr;
+    data = {"Quota_Territory":finalTerr};
+    //  info finalTerr.toLong();
+    info data;
+    updateresp = zoho.crm.updateRecord("Invoices",SO.get("id"),data);
+    info updateresp;
+    data = {"Owner":owner.get("id")};
+    info data;
+    updateresp = zoho.crm.updateRecord("Invoices",SO.get("id"),data);
+    info updateresp;
+
+
+
+Deluge Code : invoice_list = zoho.crm.getRecords("Invoices",1,200);
+query_map = Map(); 
+update_list = list();
+for each invoice in invoice_list {
+    territory = invoice.get("Territory");
+
+    if(query_map.get(territory) == null){ 
+        terr_response = zoho.crm.searchRecords("Regions","(Name:equals:" + territory + ")"); 
+
+        if(terr_response != null && !terr_response.isEmpty()){ 
+            owner = terr_response.get(0).get("Owner"); 
+            update_list.add({"id":invoice.get("id"),"Territory_Quota":terr_response.get(0).get("id"),"Owner" : owner.get("id")}); 
+            query_map.put(territory,{  //putting into the map to keep track
+                "quota" : terr_response.get(0).get("id"),
+                "owner" : terr_response.get(0).get("Owner")
+            }); 
+        }
+    }
+    else {
+        terr = query_map.get(territory);
+        update_list.add({
+            "id" : invoice.get("id"),
+            "Territory_Quota" : terr.get("id"),
+            "Owner" : terr.get("owner")
+            });
+    }
+
+    if(update_list.size() == 100){
+        zoho.crm.bulkUpdate("Invoices",update_list);
+        update_list = List();
+    }
+}
+
+if(update_list.size() > 0){
+    zoho.crm.bulkUpdate("Invoices",update_list);
+    update_list = List();
+}
+
+
+Link of All record that are tested :  Invoices(module) : 1. https://crm.zoho.com/crm/org850288137/tab/Invoices/6230848000049781446 
+                                                         2. https://crm.zoho.com/crm/org850288137/tab/Invoices/6230848000049781504
+                                                         3. https://crm.zoho.com/crm/org850288137/tab/Invoices/6230848000049781516
+                                                         4. https://crm.zoho.com/crm/org850288137/tab/Invoices/6230848000049781528
+                                                         5. https://crm.zoho.com/crm/org850288137/tab/Invoices/6230848000049781540
+
+
+video link : https://docs.google.com/videos/d/1oO7dDb4EN_eJ7n2ZWYgG_xDwnjjgRXEyAegM0W6E6QY/edit?usp=sharing
+
+

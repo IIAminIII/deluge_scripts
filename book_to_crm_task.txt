@@ -1,0 +1,21 @@
+submitted by 
+Aminul Islam
+11th nov, 2025
+
+
+task : Need to create deal in zoho CRM according to estimate from zoho books. Also change the status of the deal according to estimates status.
+
+function_name : 1. creating_estimates
+                2. changing_status_of_an_estimate
+
+workflow_names : 1. creating_deal
+                 2. changing status of a deal
+
+video_link : https://workdrive.zohoexternal.com/file/2m25u2423cb6010e448e0884410f440444480
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053224010
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053245031
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053235009
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053221025
+                 https://crm.zoho.com/crm/org850288137/tab/Potentials/6230848000053247029

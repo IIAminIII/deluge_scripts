@@ -1,0 +1,21 @@
+submitted by 
+Aminul Islam 
+date : 7th november,2025
+
+task : Informatix task for exam
+        Read the docs carefully
+        1. What is the problem with current setup
+        2. Explain what you are asked to do
+        3. Explain How you can acheive this
+        4. What is the timeframe for completing task
+        5. What could be the budget to do this.
+
+
+function_name : informatix_task
+
+video_link : https://workdrive.zohoexternal.com/file/vpmz39c88c1ea8cce4a87804bad02249c1fda
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000053278009
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000053103099
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000052908102
+                 https://crm.zoho.com/crm/org850288137/tab/Leads/6230848000052870184

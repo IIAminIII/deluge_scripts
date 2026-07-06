@@ -1,0 +1,28 @@
+submitted by 
+Aminul Islam 
+11/9/2025
+
+
+task : 1. upsert record 
+       2. record clone
+       3. List of Deleted Records
+       notes : 
+              1. create a note
+              2. get notes
+              3. update a note
+              4. delete a note
+
+
+
+functions : 1. upsert_a_record_using_rest_api
+            2. clone_function_using_rest_api
+            3. get_list_of_deleted_record
+            4. create_note_in_module
+            5. get_note_from_module_using_rest
+            6. update_a_note_using_rest_api
+            7. delete_a_note_using_rest_api
+
+tested record : https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050749005
+                https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050745001
+                https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050733007
+                https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050720010

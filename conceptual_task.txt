@@ -1,0 +1,32 @@
+submitted by: 
+Aminul Islam
+6 oct, 2025
+updated : 15th oct, 2025
+
+
+
+task :  Conceptual Task :
+        Once a Task is Created, share the Task to all Group Member of a Specific Group with exactly same details.
+        Once one task is closed, close all tasks of the same Task we created for all Group Members.
+
+workflow name : 1. sharing_task_to_all_group_member
+                2. closing_all_task_after_one_task_is_closed
+
+
+
+updated_video : https://workdrive.zohoexternal.com/file/l6jw0c3d608aab31043939dd4418c2197b777
+video link :   https://workdrive.zohoexternal.com/file/b9ym6b670cf27e3a94a698e8b8a39c3bf00b4
+
+
+
+tested_records : https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000051633095
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000051633264
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000051633330
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052277015
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052238944
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052289015
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052238923
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052301012
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052238866
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052238845
+                 https://crm.zoho.com/crm/org850288137/tab/Tasks/6230848000052301007

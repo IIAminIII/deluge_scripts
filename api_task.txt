@@ -1,0 +1,16 @@
+submitted By : Aminul Islam 
+date : 12th sep , 2025
+
+
+function_name : 1. sending_a_mail
+                2. list_of_allowed_from_addresses
+                3. view_email
+                4. emails_of_a_record
+                5. download_email_attachment
+                6. download_inline_image_of_an_email
+
+tested_all_record : https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050779110
+                    https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050779073
+                    https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050779068
+                    https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050779037
+                    https://crm.zoho.com/crm/org850288137/tab/CustomModule16/6230848000050720010
